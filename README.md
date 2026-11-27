@@ -25,10 +25,10 @@ Before moving into Data Analytics, I spent two years as an Executive and Virtual
 - Getting better at SQL and Python
     
 ## My Projects
-[SuperStore Sales Perfromance](https://github.com/adaeudoxie/Superstore-Sales-Performance)
-[CFPB Consumer Complaint Analysis](https://github.com/adaeudoxie/CFPB-Consumer-Complaint-Analysis)
-[Hospital Operations Analysis](https://github.com/adaeudoxie/Hospital-Operations-Analytics)
-[Morocco Electricity Consumption Analysis](https://github.com/adaeudoxie/Morocco-Electricity-Consumption)
+- [SuperStore Sales Perfromance](https://github.com/adaeudoxie/Superstore-Sales-Performance)
+- [CFPB Consumer Complaint Analysis](https://github.com/adaeudoxie/CFPB-Consumer-Complaint-Analysis)
+- [Hospital Operations Analysis](https://github.com/adaeudoxie/Hospital-Operations-Analytics)
+- [Morocco Electricity Consumption Analysis](https://github.com/adaeudoxie/Morocco-Electricity-Consumption)
 
 ## I'd Love to Meet You:
 [LinkedIn](linkedin.com/in/favoureudoxie)
